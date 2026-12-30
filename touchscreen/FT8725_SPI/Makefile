@@ -4,7 +4,6 @@ ccflags-$(CONFIG_DRM_MEDIATEK_V2) += -I$(srctree)/drivers/gpu/drm/mediatek/media
 ccflags-y += -I$(srctree)/drivers/input/touchscreen/tpd_notify/
 # N19A code for HQ-359934 by p-huangyunbiao at 2023/12/19 end
 ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
-ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
 ccflags-y += -I$(srctree)/drivers/base
 ccflags-y += -I$(srctree)/drivers/misc/mediatek/hwmon/include
 ccflags-y += -I$(srctree)/drivers/misc/mediatek/alsps/inc/

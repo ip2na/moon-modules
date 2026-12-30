@@ -3,7 +3,6 @@ ccflags-y += -I$(srctree)/drivers/input/touchscreen/MTK1151
 ccflags-y += -I$(srctree)/drivers/input/touchscreen/MTK1151/include/$(CONFIG_GT1151_FIRMWARE)/
 ccflags-y += -I$(srctree)/drivers/input/touchscreen/MTK1151/include/$(CONFIG_GT1151_CONFIG)/
 ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
-ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
 # In case the platform does NOT support this type of sensors
 obj-m += mtk1151.o
 mtk1151-y   +=  mtk_tpd.o

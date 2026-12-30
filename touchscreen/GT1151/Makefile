@@ -1,6 +1,5 @@
 # Linux driver folder
 ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
-ccflags-y += -I$(srctree)/drivers/misc/mediatek/include/mt-plat/
 obj-m += gt1151.o
 gt1151-y	+=  gt1x_generic.o
 gt1151-n	+=  gt1x_tools.o
