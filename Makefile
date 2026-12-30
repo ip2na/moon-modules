@@ -1,0 +1,10 @@
+KERNEL_OUT ?= $(error set KERNEL_OUT to the kernel build dir)
+srctree ?= $(KERNEL_OUT)/..
+
+obj-m += touchscreen/
+
+all:
+	$(MAKE) -C $(KERNEL_OUT) M=$(CURDIR) KBUILD_EXTRA_SYMBOLS=$(KERNEL_OUT)/Module.symvers modules
+
+clean:
+	$(MAKE) -C $(KERNEL_OUT) M=$(CURDIR) clean
