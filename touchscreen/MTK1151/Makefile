@@ -18,3 +18,4 @@ mtk1151-y   +=  gt1x_tpd.o
 mtk1151-y   +=  gt1x_update.o
 mtk1151-y   +=  gt1x_extents.o
 ccflags-y += -I$(srctree)/drivers/gpu/drm/mediatek/mediatek_v2
+ccflags-y += -I$(src)

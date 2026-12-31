@@ -46,3 +46,4 @@ ilitek9882-objs += ilitek_v3.o \
 		# $(fwupdate).o \
 		# ilitek_v3_node.o
 # endif
+ccflags-y += -I$(src)
