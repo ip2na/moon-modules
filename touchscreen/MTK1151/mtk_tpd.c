@@ -9,7 +9,7 @@
 #include <linux/device.h>
 #include <linux/slab.h>
 #include <linux/uaccess.h>
-#include "../../../gpu/drm/mediatek/mediatek_v2/mtk_disp_notify.h"
+#include "mtk_disp_notify.h"
 #ifdef CONFIG_MTK_MT6306_GPIO_SUPPORT
 #include <mtk_6306_gpio.h>
 #endif

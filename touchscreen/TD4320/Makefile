@@ -17,3 +17,4 @@ td4320-y += synaptics_tcm_recovery.o
 td4320-n += synaptics_tcm_zeroflash.o
 td4320-y += synaptics_tcm_diagnostics.o
 td4320-n += synaptics_tcm_romboot.o
+ccflags-y += -I$(srctree)/drivers/gpu/drm/mediatek/mediatek_v2

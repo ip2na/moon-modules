@@ -15,7 +15,7 @@
 #include <linux/platform_device.h>
 #include "synaptics_tcm.h"
 #if IS_ENABLED(CONFIG_DRM_MEDIATEK)
-#include "../../../gpu/drm/mediatek/mediatek_v2/mtk_disp_notify.h"
+#include "mtk_disp_notify.h"
 #endif
 
 
