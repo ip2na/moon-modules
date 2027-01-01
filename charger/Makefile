@@ -10,3 +10,5 @@ obj-y 					+= battery_secrete/
 ifeq ($(KERNEL_FACTORY_BUILD),1)
 KBUILD_CFLAGS += -DKERNEL_FACTORY_BUILD=1
 endif
+
+subdir-ccflags-y += -I$(KBUILD_EXTMOD)/typec/tcpc -I$(KBUILD_EXTMOD)/typec/tcpc/inc -I$(srctree)/drivers/gpu/drm/mediatek/mediatek_v2
