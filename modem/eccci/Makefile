@@ -1,4 +1,5 @@
 #
+subdir-ccflags-y += -I$(KBUILD_EXTMOD)/modem/eccci
 # Copyright (C) 2016 MediaTek Inc.
 #
 # This program is free software; you can redistribute it and/or modify
