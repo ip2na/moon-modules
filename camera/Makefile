@@ -4,3 +4,4 @@ obj-m += cam_timesync/
 obj-m += camera_mem/
 obj-m += cameraisp/
 obj-m += flashlight/
+obj-m += ccu/src/

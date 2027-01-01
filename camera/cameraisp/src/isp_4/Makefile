@@ -41,3 +41,4 @@ else ifeq ($(CONFIG_MTK_CAMERA_ISP_RAW_SUPPORT), y)
 
     obj-$(CONFIG_MTK_CAMERA_ISP_RAW_SUPPORT) += cam_qos_4.o
 endif
+ccflags-y += -I$(src)
