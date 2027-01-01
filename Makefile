@@ -13,3 +13,4 @@ obj-m += typec/
 obj-m += charger/
 obj-m += sensors/
 obj-m += lens/
+obj-m += camera/
