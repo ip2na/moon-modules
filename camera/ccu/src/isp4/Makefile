@@ -37,3 +37,4 @@ ccu_isp4-objs += ccu_sw_ver.o
 
 #obj-$(CONFIG_MTK_VPU) += ccu_hw.o
 #obj-y += ccu_hw.o ccu_reg.o ccu_kd_mailbox.o ccu_i2c_hw.o ccu_sw_ver.o
+ccflags-y += -I$(src)

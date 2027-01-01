@@ -34,3 +34,4 @@ ccu_isp6s-objs += ccu_drv.o
 ccu_isp6s-objs += ccu_ipc.o
 ccu_isp6s-objs += ccu_mva.o
 
+ccflags-y += -I$(src)
