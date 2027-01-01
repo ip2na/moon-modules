@@ -9,3 +9,5 @@ all:
 clean:
 	$(MAKE) -C $(KERNEL_OUT) M=$(CURDIR) clean
 obj-m += typec/
+
+obj-m += charger/
