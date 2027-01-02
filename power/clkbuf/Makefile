@@ -1,3 +1,4 @@
+ccflags-y += -I$(src)/v1/inc
 MFD_TOP = $(srctree)/drivers/mfd
 
 #Old GKI
