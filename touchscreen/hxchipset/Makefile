@@ -7,9 +7,9 @@ ccflags-$(CONFIG_DRM_MEDIATEK_V2) += -I$(srctree)/drivers/gpu/drm/mediatek/media
 
 MODULE_NAME := himax_mmi
 
-PREFIX_SRC = $(srctree)/$(src)/
+PREFIX_SRC = $(src)/
 
-HX_SRC := $(wildcard $(srctree)/$(src)/*.c)
+HX_SRC := $(wildcard $(src)/*.c)
 
 # string definition
 STR_HXINCELL := himax_ic_incell_core
@@ -115,7 +115,7 @@ ld_array_end_sym = $(subst -,_,$(subst .,_,$(subst /,_,$(ld_array_end_str))))
 obj_array_end_sym = _binary___Himax_firmware_bin_end
 
 $(src)/Himax_firmware.o: $(src)/Himax_firmware.bin FORCE
-	$(LD) $(LDFLAGS) -r -b binary $(srctree)/$(src)/Himax_firmware.bin -o $(objtree)/$(obj)/Himax_firmware.o
+	$(LD) $(LDFLAGS) -r -b binary $(src)/Himax_firmware.bin -o $(objtree)/$(obj)/Himax_firmware.o
 	$(OBJCOPY) --redefine-sym $(ld_array_start_sym)=$(obj_array_start_sym) $(objtree)/$(obj)/Himax_firmware.o
 	$(OBJCOPY) --redefine-sym $(ld_array_size_sym)=$(obj_array_size_sym) $(objtree)/$(obj)/Himax_firmware.o
 	$(OBJCOPY) --redefine-sym $(ld_array_end_sym)=$(obj_array_end_sym) $(objtree)/$(obj)/Himax_firmware.o

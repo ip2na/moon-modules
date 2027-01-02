@@ -71,52 +71,52 @@ obj-$(CONFIG_MTK_CMDQ_MBOX_EXT_MT6765) += cmdq-platform-mt6765.o
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT_MT6761) += cmdq-platform-mt6761.o
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT_MT6739) += cmdq-platform-mt6739.o
 else
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6833.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6833.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6833.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6853.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6853.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6853.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6873.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6873.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6873.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6885.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6885.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6885.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6893.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6893.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6893.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6983.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6983.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6983.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6879.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6879.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6879.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6895.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6895.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6895.o
 endif
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6855.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6855.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6855.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6789.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6789.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6789.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6768.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6768.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6768.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6765.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6765.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6765.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6761.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6761.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6761.o
 endif
 
-ifneq ($(wildcard $(srctree)/$(src)/cmdq-platform-mt6739.c),)
+ifneq ($(wildcard $(src)/cmdq-platform-mt6739.c),)
 obj-$(CONFIG_MTK_CMDQ_MBOX_EXT) += cmdq-platform-mt6739.o
 endif
 
