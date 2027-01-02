@@ -28,4 +28,4 @@ obj-$(CONFIG_MTK_FRS) += frs/
 
 obj-$(CONFIG_MTK_LOAD_TRACKER) += load_track/
 obj-$(CONFIG_MTK_LOAD_TRACKER) += uload_ind/
-subdir-ccflags-y += -I$(srctree)/drivers/misc/mediatek/include
+subdir-ccflags-y += -I$(KBUILD_EXTMOD)/perf/performance/fpsgo_v3
