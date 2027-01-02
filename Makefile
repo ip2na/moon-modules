@@ -19,3 +19,4 @@ obj-m += media/
 obj-m += debug/
 obj-m += periph/
 obj-m += perf/
+obj-m += power/
