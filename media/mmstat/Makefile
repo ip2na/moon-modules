@@ -11,3 +11,4 @@
 # GNU General Public License for more details.
 #
 obj-$(CONFIG_MMSTAT_TRACER) += trace_mmstat.o
+ccflags-y += -I$(src)
