@@ -1,0 +1,12 @@
+obj-m += performance/
+obj-m += sched/
+obj-m += task_turbo/
+obj-m += perf_common/
+obj-m += qos/
+obj-m += smi/
+obj-m += mmqos/
+obj-m += mmdvfs/
+obj-m += mtk-interconnect/
+obj-m += geniezone/
+obj-m += trusted_mem/
+obj-m += memory-amms/
