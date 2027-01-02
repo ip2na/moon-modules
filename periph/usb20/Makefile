@@ -60,3 +60,4 @@ musb_hdrc-y += musbhsdma.o usb20_host.o
 
 obj-$(CONFIG_USB_MTK_HDRC)	+= musb_main/
 
+subdir-ccflags-y += -I$(KBUILD_EXTMOD)/periph/usb20
