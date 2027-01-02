@@ -17,3 +17,4 @@ obj-m += camera/
 obj-m += modem/
 obj-m += media/
 obj-m += debug/
+obj-m += periph/

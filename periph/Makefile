@@ -1,0 +1,12 @@
+obj-m += usb20/
+obj-m += irtx/
+obj-m += simtray/
+obj-m += spi_slave_drv/
+obj-m += widevine_drm/
+obj-m += btif/
+obj-m += extcon/
+obj-m += pwm/
+obj-m += sensor/
+obj-m += rps/
+obj-m += masp/
+obj-m += sda/
