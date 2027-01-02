@@ -35,3 +35,4 @@ ccflags-y += -I$(KBUILD_EXTMOD)/periph/usb20
 obj-$(CONFIG_USB_MTK_HDRC) += musb_main.o
 musb_main-y := musb.o
 
+ccflags-y += -I$(src)
