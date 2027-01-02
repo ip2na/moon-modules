@@ -15,3 +15,4 @@ obj-m += sensors/
 obj-m += lens/
 obj-m += camera/
 obj-m += modem/
+obj-m += media/
